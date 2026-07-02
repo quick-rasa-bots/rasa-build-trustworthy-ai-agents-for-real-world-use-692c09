@@ -1,0 +1,250 @@
+# About Rasa | Building Trustworthy, Scalable AI Agents
+Source: https://rasa.com/about
+
+About Rasa | Building Trustworthy, Scalable AI Agents
+Automate with confidence. Connect with trust.
+About Rasa
+Rasa simplifies building complex conversational AI by extending LLMs with reliable business logic. Our platform enables enterprises to build sophisticated AI agents that handle millions of interactions securely, giving you complete control to scale automation.
+Automate with confidence. Connect with trust.
+Message from
+the Founder
+In 2016, we built Rasa NLU to give developers control over their language understanding. No more black-box APIs or vendor lock-in. That idea resonated with millions because owning your stack matters when it’s powering real-world automation.
+Then came the LLM wave. Everyone raced to plug their workflows into closed models and hoped for the best. But we’ve seen how that story ends: high costs, unpredictable behavior, and little control when things go wrong.
+So we did what we’ve always done and built the infrastructure we wished we had.
+Rasa today lets you run your own LLMs, fine-tune them for your business, and keep complete control over the logic and performance. Our CALM (Conversational AI with Language Models) architecture separates language from execution, so you get fluent conversations and predictable results, even in complex enterprise environments.
+You don’t have to trade flexibility for reliability. You can have both, and you can own it end-to-end.
+We'd love to connect if that sounds like what you’re building toward.
+—
+Alan Nichol, Co-Founder & CTO, Rasa
+Vision
+To empower organizations to create AI agents that integrate every customer interaction into one ongoing conversation.
+Mission
+A platform to easily build trust AI agents that scale, adapt to your business, and are designed to evolve.
+team
+Meet the Team
+William Shaffer
+Manager, Business Development
+Souvik Ghosh
+Staff Customer Success Architect
+Veljko Matic
+Senior Customer Success Engineer
+Sasa Cekrlija
+Senior VP, Engineering
+Oleg Soroka
+Staff Data Engineer
+Ifeanyi Ernest
+Senior Product Designer
+Sanchari Ghosh
+Senior QA Engineer
+Maria Klimkin
+Senior Software Engineer
+Sam Kange
+Enterprise Account Executive
+Alex Weidauer
+Co-founder & Strategic Advisor
+Mariah Probst
+Senior Business Development Representative
+Kathryn Bottrell
+Senior Events Manager
+Ognjen Francuski
+Senior Machine Learning Engineer
+Mathew Searle
+VP Finance
+Lena Nguyen
+Senior Customer Success Engineer
+Relja Veinovic
+Senior Customer Success Engineer
+Bojan Petrovic
+Staff Engineer - Tech Lead
+Bertisa Grezda
+Senior Customer Success Manager
+Eman Mahmoodi
+Staff Customer Success Engineer
+Daksh Varshneya
+Staff Product Manager
+Vikas Bhambri
+Chief Revenue Officer
+Bruno Lomardo
+Senior Talent Acquisition Partner & Community Partner
+Angel Faraldo
+Customer Success Engineer
+Yury Kopytov
+Senior Product Manager
+Diana Muse
+Senior Machine Learning Engineer
+Sarah Rose
+Manager, People Operations
+Miloš Brajević
+Senior Software Engineer
+Maksim Moiseikin
+Senior Machine Learning Engineer
+Bartłomiej Nawój
+Senior Customer Success Engineer
+James Mackay
+Regional Sales Manager EMEA
+Marcs Wilkinson
+Director, Product Design
+Lisa Hufnell
+Director, People Operations & Talent
+Breanna Tipper
+Accounting Manager
+Anca Lita
+Senior Software Engineer
+Jamie MacDonald
+Director, Infrastructure & Security
+Aleksandra Jelenkovic
+Revenue Operations Specialist
+Lauren Goerz
+Staff Product Marketing Manager
+Rod Rivera
+Senior Engineer, Developer Relations
+Carlos Avilan
+Senior Software Engineer
+Maria Ortiz
+Senior Director, Marketing
+Maxime Verger
+Director, Engineering
+Alex Bryant
+Staff Pre-Sales Solutions Engineer
+Alero Awala
+Security Manager
+Björn Minkmar
+Chief Product Officer
+Alena Kirdina
+Staff Product Designer
+Vladimir Anicic
+Senior DevOps Engineer
+Maxwell Monson
+Director, Revenue Operations
+Alec Crutchfield
+Senior Business Development Representative
+Sacha Lemonnier
+Senior Pre-Sales Solutions Engineer
+Rafael D'Arce
+Senior DevOps Engineer
+Geoff Burne
+Partner Manager
+Tom Bocklisch
+Principal Architect
+Marko Čelebićanin
+Senior Customer Success Engineer
+Tanja Bunk
+Staff Engineer - Tech Lead
+Caleb Keller
+Senior Pre-Sales Solutions Engineer
+Anne Brouillard
+Principal Customer Success Manager
+Leonard Fuechsel
+Software Engineer
+Amina Derouiche
+Director, Customer Success Engineering
+Tamara Avramovic
+Software Engineer
+Ana Gligoric
+People Operations Manager
+Matteo Previtali
+Senior Software Engineer
+Danilo Galjak
+Software Engineer
+Varun Shankar Subramanian
+Senior Software Engineer
+Lindsay MacDonald
+Senior Content Strategist
+Tawakalt Olaniyi
+Senior Software Engineer
+Soham Chatterjee
+Senior Customer Success Engineer
+Mohamed Addgham
+Business Development Representative
+Pavle Markovic
+Machine Learning Engineer
+Arjaan Buijk
+Staff Customer Success Engineer
+Rajesh Guleria
+Operations Manager
+Maxim-Carl Legault
+Director, Solutions Engineering
+Ian Motz
+Senior Business Development Representative
+Kevin Calrow
+Director, Sales North America
+Mercedes Goitia
+Senior Customer Success Manager
+Mihajlo Supić
+Senior Software Engineer
+Melissa Gordon
+Chief Executive Officer
+Shailendra Paliwal
+Staff Software Engineer - Tech Lead
+Mette Pedersen
+Senior Director, Customer Success Management
+Ritika Nanwani
+Senior QA Engineer
+Asad Hasan
+Senior QA Engineer
+Roland Drewell
+Staff Pre-Sales Solutions Engineer
+Courtney King
+Senior Customer Success Manager
+Andjelka Maric
+Senior Machine Learning Engineer
+Alan Nichol
+Co-Founder & CTO
+Ayoube Bakhouch
+Senior Customer Success Engineer
+Elie Feldman
+Senior Business Development Representative
+Arnaud Boivineau
+Enterprise Account Executive
+Saraswathy Kalaiselvan
+Senior Customer Success Engineer
+Amal Jayaraj
+Staff Engineer - Quality and Automations
+Paul Vallis
+Engineering Manager
+Alexander Polanco
+Engineering Manager
+Erfan Tavakoli
+Senior Product Manager
+Tom Wakin
+Customer Success Engineer
+Everett Brown
+Senior Financial Analyst
+Carl Aylett
+Senior Product Manager
+Shauna Griffin
+Director, Product
+Michael Gesell
+Partner Director
+Marko Rankovic
+Software Engineer
+Milan Stojanović
+Senior Customer Success Engineer
+Jane Lyu
+Senior Product Marketing Manager
+Our Office Locations
+Rasa Technologies GmbH
+Schönhauser Allee 175
+10119 Berlin
+Germany
+Rasa Technologies Inc
+1 Embarcadero Center, Suite 1200
+San Francisco, CA 94111
+United States
+Built for high-value, high-stakes conversations
+Backed by
+Leading Investors
+Andreessen Horowitz
+(a16z)
+PayPal Ventures
+Accel
+Basis Set Ventures
+Matthaus Krzykowski
+Salisbury Ventures
+Robin Vasan
+Mango Capital
+AI that adapts to your business, not the other way around
+Build your next AI
+agent with Rasa
+Power every conversation with enterprise-grade tools that keep your teams in control.
+get a demo

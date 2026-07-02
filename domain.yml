@@ -1,0 +1,45 @@
+version: '3.1'
+slots:
+  form_0_checkbox:
+    type: bool
+    mappings:
+    - type: from_llm
+responses:
+  utter_ask_form_0_checkbox:
+  - text: Would you like to receive updates about our solutions and features?
+  utter_form_0_complete:
+  - text: Thanks for your interest! We'll keep you updated.
+    metadata:
+      rephrase: true
+  utter_form_0_failed:
+  - text: There was an issue with your request, but don't worry—we'll get it sorted.
+    metadata:
+      rephrase: true
+  utter_session_greeting:
+  - text: Hi there! I'm here to help you explore how Rasa can empower your business
+      with trustworthy AI agents. What would you like to know?
+  utter_no_knowledge_base:
+  - text: 'I''m not sure about that, but I''m here to help with anything else you
+      might need. You can reach the team here: https://rasa.com/resources'
+    metadata:
+      rephrase: true
+  utter_no_relevant_answer_found:
+  - text: 'I''m not sure about that, but I''m here to help with anything else you
+      might need. You can reach the team here: https://rasa.com/resources'
+    metadata:
+      rephrase: true
+  utter_cannot_handle:
+  - text: 'I''m not sure about that, but I''m here to help with anything else you
+      might need. You can reach the team here: https://rasa.com/resources'
+    metadata:
+      rephrase: true
+  utter_internal_error_rasa:
+  - text: 'Oops! It looks like something went wrong. Let''s try that again. You can
+      also reach the team directly here: https://rasa.com/resources'
+    metadata:
+      rephrase: true
+actions:
+- action_submit_form_0
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

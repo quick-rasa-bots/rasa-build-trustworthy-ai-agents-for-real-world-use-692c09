@@ -1,0 +1,29 @@
+<!--
+  quick-rasa chat widget for Rasa | Build Trustworthy AI Agents for Real-World Use
+  Paste this into your site's HTML. Replace RASA_SERVER_URL with your deployed
+  Rasa server (the SocketIO endpoint, e.g. https://bot.yourdomain.com).
+  Colors/fonts below were auto-detected from https://rasa.com.
+-->
+<script
+  type="module"
+  src="https://unpkg.com/@rasahq/chat-widget-ui/dist/rasa-chatwidget/rasa-chatwidget.esm.js"
+></script>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@rasahq/chat-widget-ui/dist/rasa-chatwidget/rasa-chatwidget.css"
+/>
+
+<style>
+  rasa-chatbot-widget {
+    --rasa-chatwidget-primary-color: #5a17ee;
+    --rasa-chatwidget-secondary-color: #080327;
+    --rasa-chatwidget-background-color: #FFFFFF;
+    --rasa-chatwidget-text-color: #000000;
+    --rasa-chatwidget-font-family: "Sohne Buch", Arial, sans-serif;
+  }
+</style>
+
+<rasa-chatbot-widget
+  server-url="RASA_SERVER_URL"
+  title="Rasa | Build Trustworthy AI Agents for Real-World Use Assistant"
+></rasa-chatbot-widget>

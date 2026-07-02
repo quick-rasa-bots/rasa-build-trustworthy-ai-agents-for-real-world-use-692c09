@@ -1,0 +1,11 @@
+# Rasa Developer Edition | Free License Key Request
+Source: https://rasa.com/rasa-pro-developer-edition-license-key-request
+
+Rasa Developer Edition
+The Rasa Developer Edition is free and gives you access to Rasa with CALM (Conversational AI with Language Models). You can run it locally on your laptop or deploy it to a development, staging, or production server. This license is free and valid for up to 1,000 conversation per month (100 if used by your employees). Detailed license terms can be found here.
+Rasa's Support and Feedback Channels
+Rasa values the experiences and insights of early adopters. Hearing from teams pushing the limits of Rasa reflects a dedication to collaborative growth. Share your feedback, be a part of the conversation, and contribute to the ongoing evolution of CALM and the broader field of conversational AI. Head to our community forum to share your feedback and questions.
+AI that adapts to your business, not the other way around
+Build your next AI
+agent with Rasa
+Power every conversation with enterprise-grade tools that keep your teams in control.

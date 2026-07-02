@@ -1,0 +1,14 @@
+test_cases:
+- test_case: knowledge question routes to search
+  steps:
+  - user: What can you tell me about Rasa | Build Trustworthy AI Agents for Real-World
+      Use?
+    assertions:
+    - flow_started: pattern_search
+- test_case: form_0 request starts the flow and collects details
+  steps:
+  - user: I'd like to submit the form 1
+    assertions:
+    - flow_started: form_0
+    - bot_uttered:
+        utter_name: utter_ask_form_0_checkbox

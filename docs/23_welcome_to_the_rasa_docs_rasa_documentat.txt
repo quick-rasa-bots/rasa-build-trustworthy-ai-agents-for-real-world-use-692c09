@@ -1,0 +1,39 @@
+# Welcome to the Rasa Docs | Rasa Documentation
+Source: https://www.rasa.com/docs
+
+Welcome to the Rasa Docs | Rasa Documentation
+Skip to main content
+Build your first agent in just a few minutes with
+Rasa Copilot
+.
+On this page
+The Rasa Platform helps teams build, test, deploy, and analyze AI agents at scale.
+Whether launching your first agent or scaling enterprise AI, Rasa is set up to adapt and grow with you.
+Get started
+​
+Try instantly
+Hello Rasa Playground
+Prototype an agent in minutes using natural language in your browser. No setup required.
+Build locally
+v3.16+
+Rasa Tools (MCP)
+Build and test agents using Rasa specific MCP tools with Cursor, Claude Code, VS Code, or JetBrains IDEs.
+Learn More
+​
+Grow your understanding of Rasa concepts.
+Core Concepts
+Dive deeper into the concepts behind Rasa.
+Guides
+Have a usecase in mind? Check out our Guides for how Rasa helps you build agents.
+Team Resources
+Jumpstart your agent and setup your team for success with some best practices.
+Dive into the Products
+​
+Find detailed guidance for each step of building agents in our product docs.
+Rasa
+The powerful pro-code interface for building agents.
+Studio
+The intuitive no-code interface for building agents.
+Get started
+Learn More
+Dive into the Products

@@ -1,0 +1,29 @@
+flows:
+  form_0:
+    description: 'Submit the form 1 on Rasa | Build Trustworthy AI Agents for Real-World
+      Use: collect the visitor''s details and send them. Start this ONLY when the
+      user clearly wants to form 0 or submit their details — e.g. ''sign me up'',
+      ''request a demo'', ''get in touch''. Do NOT start it for general questions
+      about Rasa | Build Trustworthy AI Agents for Real-World Use, its products, pricing,
+      or content — those are knowledge questions.'
+    steps:
+    - collect: form_0_checkbox
+      description: The user's guides. If the user indicates they don't have one or
+        would rather not share it, set this slot to 'none' and move on instead of
+        asking again.
+    - action: action_submit_form_0
+  pattern_session_start:
+    description: Flow for starting the conversation.
+    nlu_trigger:
+    - intent: session_start
+    steps:
+    - action: utter_session_greeting
+  pattern_search:
+    description: Handle knowledge-based questions about the website.
+    steps:
+    - action: action_trigger_search
+  pattern_completed:
+    description: A conversation step has completed.
+    steps:
+    - noop: true
+      next: END

@@ -1,0 +1,62 @@
+# Rasa Resources | Guides, Whitepapers & Tools for AI Builders
+Source: https://rasa.com/resources
+
+Rasa Resources | Guides, Whitepapers & Tools for AI Builders
+Resources
+Take your Rasa knowledge to the next level with on demand webinars, whitepapers, case studies, and more
+Thank you! Your submission has been received!
+Oops! Something went wrong while submitting the form.
+Best AI Agents by Vertical: The Ultimate Enterprise Guide
+This guide covers what determines AI agent success by industry. We look at the technical requirements, regulatory constraints, and operational realities that separate production-ready deployments from proof-of-concept demos that never scale.
+View guide
+Guide
+Mind the Security Gap: The tradeoffs between flexibility and safety in AI Agents
+Join Rod Rivera, Rasa DevRel, and Matt Fiedler, Lakera AI Product Manager, to examine how different AI agent architectures perform under security testing and why each impacts security outcomes differently. This online event is ideal for AI architects, security professionals, and business leaders who want to understand the security implications of deploying conversational AI strategies for customer interactions.
+View Online Event
+Online Event
+Rasa Orchestration Series: Agents talking to agents
+A2A provides a standard way to plug external agents into assistants as “black boxes” while still keeping the conversation smooth, contextual, and coherent. In this session, we’ll break down how Rasa uses A2A to let your assistant borrow skills from external specialized agents, when this approach makes sense (and when it doesn’t), and what design patterns actually work in production.
+View Online Event
+Online Event
+Rasa Orchestration Series: Context Engineering for MCP
+MCP (Model Context Protocol) is quickly becoming the backbone for connecting agents, tools, and context. In this session, we’ll identify how MCP adds tangible value, how it changes the way agents communicate, and what common design patterns are emerging. We’ll also look at context engineering in practice: why context isn’t just “stuffed into a prompt,” but must be dynamically generated, shaped, and routed.
+View Online Event
+Online Event
+Structuring Al Agents for Control and Scale
+Understand where Al agents introduce risk and how CALM provides structural safeguards against common failure modes in LLM-powered systems
+View Whitepaper
+Ebook
+Conversational AI Platform Buyer's Guide
+Navigate the world of generative conversational AI solutions and make the right choice to drive business success and innovation.
+View Guide
+Guide
+How Deutsche Telekom IT went from 0 to 100 Flows with Rasa CALM
+Hear how Deutsche Telekom's team achieved remarkable results by leveraging Rasa's comprehensive framework through implementing sophisticated early response procedures for incident management, integrating subject matter experts into the development process, and balancing cost control with performance optimization.
+View Online Event
+Online Event
+Scaling Smarter Banking with Conversational AI
+Download the practical guide to designing, deploying, and scaling AI agents built for banking, powered by Rasa’s CALM (Conversational AI with Language Models) architecture.
+View Ebook
+Ebook
+Beyond Prompt-and-Pray: Building Reliable LLM-Powered Software in an Agentic World
+Join Alan Nichol, Rasa Co-Founder and CTO, Lauren Goerz, Sr. Technical Marketing Engineer, and Bertisa Grezda, Customer Success Manager, to learn how leading companies are moving beyond the risky "prompt-and-pray" methodology to develop reliable, secure, and scalable AI systems.
+View Online Event
+Online Event
+Voice AI Unlocked: The Tech Powering Next-Gen Enterprise Support
+Join Rasa Staff Resident AI Engineer Souvik Ghosh and Cartesia's CEO Karan Goel for an exclusive deep-dive into the future of enterprise Voice AI. Watch real-time demonstrations of breakthrough voice technology that's transforming customer experience in banking and telecommunications.
+View Online Event
+Online Event
+[BLUEPRINT] How to Implement Voice AI That Delivers Real Results
+This guide is built for teams who need voice AI that performs, not just sounds good. If you're scaling automation and want something that holds up under pressure while cutting LLM costs by 80% and reducing response times by 8x, we think you’ll find this helpful.
+View Ebook
+Ebook
+Conversation Design in the Age of AI Agents
+Our new conversation design blueprint shows how to build assistants that solve real problems. Download the blueprint and see why modern conversation design is more important than ever.
+View Ebook
+Ebook
+load more
+AI that adapts to your business, not the other way around
+Build your next AI
+agent with Rasa
+Power every conversation with enterprise-grade tools that keep your teams in control.
+get a demo
